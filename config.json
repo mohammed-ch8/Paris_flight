@@ -1,0 +1,12 @@
+{
+  "origins": ["CMN", "FEZ", "RBA"],
+  "destinations": ["CDG", "ORY", "BVA"],
+  "date_from": "2027-01-03",
+  "date_to": "2027-01-07",
+  "direct_only": true,
+  "adults": 1,
+  "currency": "EUR",
+  "provider": "serpapi",
+  "price_change_threshold_eur": 1,
+  "top_n_in_daily_summary": 10
+}
