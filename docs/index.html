@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Paris Flights</title>
+<meta name="theme-color" content="#0f766e">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Paris Flights">
+<style>
+  :root {
+    --bg: #f6f7f8; --card: #ffffff; --text: #14181f; --muted: #5c6670; --line: #e3e7ea;
+    --accent: #0f766e; --down: #15803d; --down-bg: #dcfce7; --up: #b91c1c; --up-bg: #fee2e2;
+    --chip: #eef1f3; --spark: #0f766e;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0e1215; --card: #171c21; --text: #e8ecef; --muted: #98a3ad; --line: #272e35;
+      --accent: #2dd4bf; --down: #4ade80; --down-bg: #123524; --up: #f87171; --up-bg: #3b1616;
+      --chip: #212830; --spark: #2dd4bf;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
+  }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 16px; }
+  header { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+  h1 { font-size: 20px; margin: 0 0 2px; }
+  .sub { color: var(--muted); font-size: 13px; }
+  button.refresh {
+    border: 1px solid var(--line); background: var(--card); color: var(--text);
+    border-radius: 10px; padding: 8px 12px; font: inherit; cursor: pointer; white-space: nowrap;
+  }
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 14px; }
+  .stat { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; }
+  .stat b { display: block; font-size: 20px; font-variant-numeric: tabular-nums; }
+  .stat span { color: var(--muted); font-size: 12px; }
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+  .filters select {
+    background: var(--card); color: var(--text); border: 1px solid var(--line);
+    border-radius: 10px; padding: 8px 10px; font: inherit;
+  }
+  .changes { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; margin-bottom: 14px; }
+  .changes h2 { font-size: 14px; margin: 0 0 6px; }
+  .changes ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 13px; }
+  .list { display: grid; gap: 8px; }
+  .row {
+    display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; align-items: center;
+    background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px;
+    text-decoration: none; color: inherit;
+  }
+  .row:hover { border-color: var(--accent); }
+  .route { font-weight: 600; }
+  .meta { color: var(--muted); font-size: 13px; }
+  .price { text-align: right; font-size: 19px; font-weight: 700; font-variant-numeric: tabular-nums; }
+  .badge { display: inline-block; font-size: 12px; font-weight: 600; border-radius: 999px; padding: 1px 8px; margin-left: 6px; }
+  .badge.down { background: var(--down-bg); color: var(--down); }
+  .badge.up { background: var(--up-bg); color: var(--up); }
+  .badge.low { background: var(--chip); color: var(--muted); font-weight: 500; }
+  svg.spark { width: 84px; height: 22px; display: block; margin-left: auto; }
+  .empty { text-align: center; color: var(--muted); padding: 40px 0; }
+  .err { background: var(--up-bg); color: var(--up); border-radius: 12px; padding: 12px; margin-bottom: 12px; display: none; }
+  footer { color: var(--muted); font-size: 12px; text-align: center; padding: 18px 0 8px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Morocco → Paris</h1>
+      <div class="sub" id="sub">Loading…</div>
+    </div>
+    <button class="refresh" id="refresh">Refresh</button>
+  </header>
+
+  <div class="err" id="err"></div>
+
+  <div class="stats">
+    <div class="stat"><b id="s-min">–</b><span>Cheapest</span></div>
+    <div class="stat"><b id="s-count">–</b><span>Direct flights</span></div>
+    <div class="stat"><b id="s-chg">–</b><span>Price changes</span></div>
+  </div>
+
+  <div class="filters">
+    <select id="f-origin"><option value="">All origins</option></select>
+    <select id="f-dest"><option value="">All Paris airports</option></select>
+    <select id="f-date"><option value="">All dates</option></select>
+  </div>
+
+  <div class="changes" id="changes" hidden>
+    <h2>Changed since last check</h2>
+    <ul id="changes-list"></ul>
+  </div>
+
+  <div class="list" id="list"></div>
+  <footer id="foot"></footer>
+</div>
+
+<script>
+const AIRPORTS = {
+  CMN: "Casablanca", FEZ: "Fès", RBA: "Rabat",
+  CDG: "Paris CDG", ORY: "Paris Orly", BVA: "Paris Beauvais"
+};
+const $ = (id) => document.getElementById(id);
+let DATA = null, HIST = {};
+
+const nm = (c) => AIRPORTS[c] || c;
+const money = (v, cur) => new Intl.NumberFormat(undefined, { style: "currency", currency: cur || "EUR", maximumFractionDigits: 0 }).format(v);
+const fmtDate = (iso) => new Date(iso + "T12:00:00").toLocaleDateString(undefined, { weekday: "short", day: "numeric", month: "short" });
+
+function spark(points) {
+  if (!points || points.length < 2) return "";
+  const vals = points.map((p) => p[1]);
+  const lo = Math.min(...vals), hi = Math.max(...vals), span = hi - lo || 1;
+  const w = 84, h = 22, step = w / (vals.length - 1);
+  const d = vals.map((v, i) => `${i ? "L" : "M"}${(i * step).toFixed(1)},${(h - 2 - ((v - lo) / span) * (h - 4)).toFixed(1)}`).join("");
+  return `<svg class="spark" viewBox="0 0 ${w} ${h}" aria-hidden="true"><path d="${d}" fill="none" stroke="var(--spark)" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></svg>`;
+}
+
+function fillSelect(sel, values, label) {
+  const cur = sel.value;
+  sel.innerHTML = `<option value="">${label}</option>` +
+    values.map((v) => `<option value="${v}">${label.startsWith("All dates") ? fmtDate(v) : nm(v)}</option>`).join("");
+  sel.value = values.includes(cur) ? cur : "";
+}
+
+function render() {
+  if (!DATA) return;
+  const cur = DATA.config.currency;
+  const o = $("f-origin").value, d = $("f-dest").value, dt = $("f-date").value;
+  const rows = DATA.offers.filter((x) => (!o || x.origin === o) && (!d || x.destination === d) && (!dt || x.date === dt));
+
+  $("s-min").textContent = rows.length ? money(rows[0].price, cur) : "–";
+  $("s-count").textContent = rows.length;
+  const changed = DATA.changes.length;
+  $("s-chg").textContent = changed;
+
+  const ch = $("changes");
+  const byId = Object.fromEntries(DATA.offers.map((x) => [x.id, x]));
+  if (changed) {
+    ch.hidden = false;
+    $("changes-list").innerHTML = DATA.changes.slice(0, 12).map((c) => {
+      const f = byId[c.id];
+      if (!f) return "";
+      return `<li>${fmtDate(f.date)} ${f.origin}→${f.destination} ${f.airline}: ${money(c.from, cur)} → <b>${money(c.to, cur)}</b></li>`;
+    }).join("");
+  } else ch.hidden = true;
+
+  $("list").innerHTML = rows.length ? rows.map((x) => {
+    let badge = "";
+    if (x.change) badge = `<span class="badge ${x.change < 0 ? "down" : "up"}">${x.change < 0 ? "▼" : "▲"} ${money(Math.abs(x.change), cur)}</span>`;
+    const low = x.lowest_seen < x.price ? `<span class="badge low">low ${money(x.lowest_seen, cur)}</span>` : "";
+    return `<a class="row" href="${x.link}" target="_blank" rel="noopener">
+      <div>
+        <div class="route">${nm(x.origin)} → ${nm(x.destination)}${badge}</div>
+        <div class="meta">${fmtDate(x.date)} · ${x.depart}–${x.arrive} · ${x.airline} ${x.flight_no} ${low}</div>
+      </div>
+      <div><div class="price">${money(x.price, cur)}</div>${spark(HIST[x.id])}</div>
+    </a>`;
+  }).join("") : `<div class="empty">No direct flights match these filters.</div>`;
+}
+
+async function load() {
+  $("err").style.display = "none";
+  try {
+    const [l, h] = await Promise.all([
+      fetch("data/latest.json", { cache: "no-store" }).then((r) => { if (!r.ok) throw new Error("latest.json " + r.status); return r.json(); }),
+      fetch("data/history.json", { cache: "no-store" }).then((r) => (r.ok ? r.json() : {})).catch(() => ({})),
+    ]);
+    DATA = l; HIST = h;
+    if (l.failed_dates && l.failed_dates.length) {
+      $("err").textContent = "Last check could not refresh " + l.failed_dates.map(fmtDate).join(", ") + ". Those prices are from the previous check.";
+      $("err").style.display = "block";
+    }
+    const when = new Date(l.generated_at);
+    const mock = l.provider === "mock" ? " · TEST DATA" : "";
+    $("sub").textContent = `Direct only · ${fmtDate(l.config.date_from)} – ${fmtDate(l.config.date_to)} · updated ${when.toLocaleString(undefined, { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" })}${mock}`;
+    fillSelect($("f-origin"), l.config.origins, "All origins");
+    fillSelect($("f-dest"), l.config.destinations, "All Paris airports");
+    const dates = [...new Set(l.offers.map((x) => x.date))].sort();
+    fillSelect($("f-date"), dates, "All dates");
+    $("foot").textContent = "Prices are the cheapest found per flight. Tap a row to check and book on Google Flights.";
+    render();
+  } catch (e) {
+    $("err").textContent = "Could not load flight data (" + e.message + "). Showing nothing until the next successful run.";
+    $("err").style.display = "block";
+  }
+}
+
+["f-origin", "f-dest", "f-date"].forEach((id) => $(id).addEventListener("change", render));
+$("refresh").addEventListener("click", load);
+document.addEventListener("visibilitychange", () => { if (!document.hidden) load(); });
+setInterval(load, 5 * 60 * 1000);
+load();
+
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+</script>
+</body>
+</html>
