@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T22:56:22+00:00",
+ "generated_at": "2026-12-15T23:00:54+00:00",
  "provider": "serpapi",
  "config": {
   "origins": [
@@ -32,8 +32,8 @@
    "price": 51.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20FEZ%20to%20BVA%20on%202027-01-07%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 51.0,
+   "change": 0.0,
    "lowest_seen": 51.0
   },
   {
@@ -48,8 +48,8 @@
    "price": 75.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20FEZ%20to%20BVA%20on%202027-01-06%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 75.0,
+   "change": 0.0,
    "lowest_seen": 75.0
   },
   {
@@ -64,8 +64,8 @@
    "price": 96.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20FEZ%20to%20ORY%20on%202027-01-07%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 96.0,
+   "change": 0.0,
    "lowest_seen": 96.0
   },
   {
@@ -80,8 +80,8 @@
    "price": 104.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20FEZ%20to%20BVA%20on%202027-01-05%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 104.0,
+   "change": 0.0,
    "lowest_seen": 104.0
   },
   {
@@ -96,8 +96,8 @@
    "price": 113.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20BVA%20on%202027-01-07%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 113.0,
+   "change": 0.0,
    "lowest_seen": 113.0
   },
   {
@@ -112,8 +112,8 @@
    "price": 126.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20FEZ%20to%20ORY%20on%202027-01-06%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 126.0,
+   "change": 0.0,
    "lowest_seen": 126.0
   },
   {
@@ -128,8 +128,8 @@
    "price": 126.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20FEZ%20to%20ORY%20on%202027-01-07%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 126.0,
+   "change": 0.0,
    "lowest_seen": 126.0
   },
   {
@@ -144,8 +144,8 @@
    "price": 127.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20BVA%20on%202027-01-06%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 127.0,
+   "change": 0.0,
    "lowest_seen": 127.0
   },
   {
@@ -160,8 +160,8 @@
    "price": 130.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20ORY%20on%202027-01-07%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 130.0,
+   "change": 0.0,
    "lowest_seen": 130.0
   },
   {
@@ -176,8 +176,8 @@
    "price": 135.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-07%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 135.0,
+   "change": 0.0,
    "lowest_seen": 135.0
   },
   {
@@ -192,8 +192,8 @@
    "price": 143.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20FEZ%20to%20ORY%20on%202027-01-05%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 143.0,
+   "change": 0.0,
    "lowest_seen": 143.0
   },
   {
@@ -208,8 +208,8 @@
    "price": 147.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20ORY%20on%202027-01-07%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 147.0,
+   "change": 0.0,
    "lowest_seen": 147.0
   },
   {
@@ -224,8 +224,8 @@
    "price": 152.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-06%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 152.0,
+   "change": 0.0,
    "lowest_seen": 152.0
   },
   {
@@ -240,8 +240,8 @@
    "price": 152.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20CDG%20on%202027-01-07%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 152.0,
+   "change": 0.0,
    "lowest_seen": 152.0
   },
   {
@@ -256,8 +256,8 @@
    "price": 162.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20FEZ%20to%20ORY%20on%202027-01-05%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 162.0,
+   "change": 0.0,
    "lowest_seen": 162.0
   },
   {
@@ -272,8 +272,8 @@
    "price": 163.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20FEZ%20to%20ORY%20on%202027-01-06%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 163.0,
+   "change": 0.0,
    "lowest_seen": 163.0
   },
   {
@@ -288,8 +288,8 @@
    "price": 167.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20ORY%20on%202027-01-06%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 167.0,
+   "change": 0.0,
    "lowest_seen": 167.0
   },
   {
@@ -304,8 +304,8 @@
    "price": 167.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20ORY%20on%202027-01-06%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 167.0,
+   "change": 0.0,
    "lowest_seen": 167.0
   },
   {
@@ -320,8 +320,8 @@
    "price": 169.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20ORY%20on%202027-01-07%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 169.0,
+   "change": 0.0,
    "lowest_seen": 169.0
   },
   {
@@ -336,8 +336,8 @@
    "price": 171.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-07%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 171.0,
+   "change": 0.0,
    "lowest_seen": 171.0
   },
   {
@@ -352,8 +352,8 @@
    "price": 186.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20ORY%20on%202027-01-06%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 186.0,
+   "change": 0.0,
    "lowest_seen": 186.0
   },
   {
@@ -368,8 +368,8 @@
    "price": 187.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-07%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 187.0,
+   "change": 0.0,
    "lowest_seen": 187.0
   },
   {
@@ -384,8 +384,8 @@
    "price": 187.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20CDG%20on%202027-01-07%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 187.0,
+   "change": 0.0,
    "lowest_seen": 187.0
   },
   {
@@ -400,8 +400,8 @@
    "price": 187.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20CDG%20on%202027-01-07%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 187.0,
+   "change": 0.0,
    "lowest_seen": 187.0
   },
   {
@@ -416,8 +416,8 @@
    "price": 189.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20FEZ%20to%20BVA%20on%202027-01-04%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 189.0,
+   "change": 0.0,
    "lowest_seen": 189.0
   },
   {
@@ -432,8 +432,8 @@
    "price": 191.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20FEZ%20to%20ORY%20on%202027-01-06%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 191.0,
+   "change": 0.0,
    "lowest_seen": 191.0
   },
   {
@@ -448,8 +448,8 @@
    "price": 202.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20CDG%20on%202027-01-07%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 202.0,
+   "change": 0.0,
    "lowest_seen": 202.0
   },
   {
@@ -464,8 +464,8 @@
    "price": 211.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-05%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 211.0,
+   "change": 0.0,
    "lowest_seen": 211.0
   },
   {
@@ -480,8 +480,8 @@
    "price": 214.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20ORY%20on%202027-01-05%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 214.0,
+   "change": 0.0,
    "lowest_seen": 214.0
   },
   {
@@ -496,8 +496,8 @@
    "price": 214.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20ORY%20on%202027-01-05%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 214.0,
+   "change": 0.0,
    "lowest_seen": 214.0
   },
   {
@@ -512,8 +512,8 @@
    "price": 214.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20ORY%20on%202027-01-05%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 214.0,
+   "change": 0.0,
    "lowest_seen": 214.0
   },
   {
@@ -528,8 +528,8 @@
    "price": 214.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20CDG%20on%202027-01-06%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 214.0,
+   "change": 0.0,
    "lowest_seen": 214.0
   },
   {
@@ -544,8 +544,8 @@
    "price": 218.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-07%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 218.0,
+   "change": 0.0,
    "lowest_seen": 218.0
   },
   {
@@ -560,8 +560,8 @@
    "price": 218.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-07%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 218.0,
+   "change": 0.0,
    "lowest_seen": 218.0
   },
   {
@@ -576,8 +576,8 @@
    "price": 218.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20CDG%20on%202027-01-07%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 218.0,
+   "change": 0.0,
    "lowest_seen": 218.0
   },
   {
@@ -592,8 +592,8 @@
    "price": 218.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-07%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 218.0,
+   "change": 0.0,
    "lowest_seen": 218.0
   },
   {
@@ -608,8 +608,8 @@
    "price": 218.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-07%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 218.0,
+   "change": 0.0,
    "lowest_seen": 218.0
   },
   {
@@ -624,8 +624,8 @@
    "price": 222.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20FEZ%20to%20ORY%20on%202027-01-04%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 222.0,
+   "change": 0.0,
    "lowest_seen": 222.0
   },
   {
@@ -640,8 +640,8 @@
    "price": 233.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-06%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 233.0,
+   "change": 0.0,
    "lowest_seen": 233.0
   },
   {
@@ -656,8 +656,8 @@
    "price": 234.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-05%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 234.0,
+   "change": 0.0,
    "lowest_seen": 234.0
   },
   {
@@ -672,8 +672,8 @@
    "price": 234.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20CDG%20on%202027-01-07%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 234.0,
+   "change": 0.0,
    "lowest_seen": 234.0
   },
   {
@@ -688,8 +688,8 @@
    "price": 243.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20FEZ%20to%20ORY%20on%202027-01-04%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 243.0,
+   "change": 0.0,
    "lowest_seen": 243.0
   },
   {
@@ -704,8 +704,8 @@
    "price": 243.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20ORY%20on%202027-01-05%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 243.0,
+   "change": 0.0,
    "lowest_seen": 243.0
   },
   {
@@ -720,8 +720,8 @@
    "price": 250.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20CDG%20on%202027-01-07%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 250.0,
+   "change": 0.0,
    "lowest_seen": 250.0
   },
   {
@@ -736,8 +736,8 @@
    "price": 255.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20BVA%20on%202027-01-04%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 255.0,
+   "change": 0.0,
    "lowest_seen": 255.0
   },
   {
@@ -752,8 +752,8 @@
    "price": 266.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20CDG%20on%202027-01-07%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 266.0,
+   "change": 0.0,
    "lowest_seen": 266.0
   },
   {
@@ -768,8 +768,8 @@
    "price": 270.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20CDG%20on%202027-01-05%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 270.0,
+   "change": 0.0,
    "lowest_seen": 270.0
   },
   {
@@ -784,8 +784,8 @@
    "price": 271.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20CDG%20on%202027-01-07%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 271.0,
+   "change": 0.0,
    "lowest_seen": 271.0
   },
   {
@@ -800,8 +800,8 @@
    "price": 274.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20FEZ%20to%20ORY%20on%202027-01-04%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 274.0,
+   "change": 0.0,
    "lowest_seen": 274.0
   },
   {
@@ -816,8 +816,8 @@
    "price": 276.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20CDG%20on%202027-01-06%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 276.0,
+   "change": 0.0,
    "lowest_seen": 276.0
   },
   {
@@ -832,8 +832,8 @@
    "price": 283.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20CDG%20on%202027-01-07%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 283.0,
+   "change": 0.0,
    "lowest_seen": 283.0
   },
   {
@@ -848,8 +848,8 @@
    "price": 284.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20CDG%20on%202027-01-07%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 284.0,
+   "change": 0.0,
    "lowest_seen": 284.0
   },
   {
@@ -864,8 +864,8 @@
    "price": 285.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20ORY%20on%202027-01-04%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 285.0,
+   "change": 0.0,
    "lowest_seen": 285.0
   },
   {
@@ -880,8 +880,8 @@
    "price": 288.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-07%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 288.0,
+   "change": 0.0,
    "lowest_seen": 288.0
   },
   {
@@ -896,8 +896,8 @@
    "price": 300.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-04%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 300.0,
+   "change": 0.0,
    "lowest_seen": 300.0
   },
   {
@@ -912,8 +912,8 @@
    "price": 308.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20CDG%20on%202027-01-06%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 308.0,
+   "change": 0.0,
    "lowest_seen": 308.0
   },
   {
@@ -928,8 +928,8 @@
    "price": 309.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20ORY%20on%202027-01-04%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 309.0,
+   "change": 0.0,
    "lowest_seen": 309.0
   },
   {
@@ -944,8 +944,8 @@
    "price": 314.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20CDG%20on%202027-01-06%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 314.0,
+   "change": 0.0,
    "lowest_seen": 314.0
   },
   {
@@ -960,8 +960,8 @@
    "price": 317.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20CDG%20on%202027-01-06%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 317.0,
+   "change": 0.0,
    "lowest_seen": 317.0
   },
   {
@@ -976,8 +976,8 @@
    "price": 321.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20BVA%20on%202027-01-03%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 321.0,
+   "change": 0.0,
    "lowest_seen": 321.0
   },
   {
@@ -992,8 +992,8 @@
    "price": 325.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20CDG%20on%202027-01-06%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 325.0,
+   "change": 0.0,
    "lowest_seen": 325.0
   },
   {
@@ -1008,8 +1008,8 @@
    "price": 328.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20FEZ%20to%20ORY%20on%202027-01-03%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 328.0,
+   "change": 0.0,
    "lowest_seen": 328.0
   },
   {
@@ -1024,8 +1024,8 @@
    "price": 328.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20FEZ%20to%20ORY%20on%202027-01-03%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 328.0,
+   "change": 0.0,
    "lowest_seen": 328.0
   },
   {
@@ -1040,8 +1040,8 @@
    "price": 334.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-06%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 334.0,
+   "change": 0.0,
    "lowest_seen": 334.0
   },
   {
@@ -1056,8 +1056,8 @@
    "price": 334.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-06%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 334.0,
+   "change": 0.0,
    "lowest_seen": 334.0
   },
   {
@@ -1072,8 +1072,8 @@
    "price": 337.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20CDG%20on%202027-01-05%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 337.0,
+   "change": 0.0,
    "lowest_seen": 337.0
   },
   {
@@ -1088,8 +1088,8 @@
    "price": 337.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20CDG%20on%202027-01-06%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 337.0,
+   "change": 0.0,
    "lowest_seen": 337.0
   },
   {
@@ -1104,8 +1104,8 @@
    "price": 346.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20CDG%20on%202027-01-05%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 346.0,
+   "change": 0.0,
    "lowest_seen": 346.0
   },
   {
@@ -1120,8 +1120,8 @@
    "price": 355.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20FEZ%20to%20BVA%20on%202027-01-03%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 355.0,
+   "change": 0.0,
    "lowest_seen": 355.0
   },
   {
@@ -1136,8 +1136,8 @@
    "price": 356.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20CDG%20on%202027-01-05%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 356.0,
+   "change": 0.0,
    "lowest_seen": 356.0
   },
   {
@@ -1152,8 +1152,8 @@
    "price": 356.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20CDG%20on%202027-01-05%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 356.0,
+   "change": 0.0,
    "lowest_seen": 356.0
   },
   {
@@ -1168,8 +1168,8 @@
    "price": 359.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20ORY%20on%202027-01-04%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 359.0,
+   "change": 0.0,
    "lowest_seen": 359.0
   },
   {
@@ -1184,8 +1184,8 @@
    "price": 359.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20CDG%20on%202027-01-04%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 359.0,
+   "change": 0.0,
    "lowest_seen": 359.0
   },
   {
@@ -1200,8 +1200,8 @@
    "price": 367.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-04%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 367.0,
+   "change": 0.0,
    "lowest_seen": 367.0
   },
   {
@@ -1216,8 +1216,8 @@
    "price": 373.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20CDG%20on%202027-01-04%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 373.0,
+   "change": 0.0,
    "lowest_seen": 373.0
   },
   {
@@ -1232,8 +1232,8 @@
    "price": 373.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-04%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 373.0,
+   "change": 0.0,
    "lowest_seen": 373.0
   },
   {
@@ -1248,8 +1248,8 @@
    "price": 373.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20CDG%20on%202027-01-04%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 373.0,
+   "change": 0.0,
    "lowest_seen": 373.0
   },
   {
@@ -1264,8 +1264,8 @@
    "price": 373.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20CDG%20on%202027-01-04%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 373.0,
+   "change": 0.0,
    "lowest_seen": 373.0
   },
   {
@@ -1280,8 +1280,8 @@
    "price": 373.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20CDG%20on%202027-01-04%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 373.0,
+   "change": 0.0,
    "lowest_seen": 373.0
   },
   {
@@ -1296,8 +1296,8 @@
    "price": 373.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20CDG%20on%202027-01-06%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 373.0,
+   "change": 0.0,
    "lowest_seen": 373.0
   },
   {
@@ -1312,8 +1312,8 @@
    "price": 373.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-06%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 373.0,
+   "change": 0.0,
    "lowest_seen": 373.0
   },
   {
@@ -1328,8 +1328,8 @@
    "price": 373.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-06%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 373.0,
+   "change": 0.0,
    "lowest_seen": 373.0
   },
   {
@@ -1344,8 +1344,8 @@
    "price": 373.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20CDG%20on%202027-01-06%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 373.0,
+   "change": 0.0,
    "lowest_seen": 373.0
   },
   {
@@ -1360,8 +1360,8 @@
    "price": 373.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-06%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 373.0,
+   "change": 0.0,
    "lowest_seen": 373.0
   },
   {
@@ -1376,8 +1376,8 @@
    "price": 373.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20CDG%20on%202027-01-06%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 373.0,
+   "change": 0.0,
    "lowest_seen": 373.0
   },
   {
@@ -1392,8 +1392,8 @@
    "price": 373.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-06%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 373.0,
+   "change": 0.0,
    "lowest_seen": 373.0
   },
   {
@@ -1408,8 +1408,8 @@
    "price": 379.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20CDG%20on%202027-01-05%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 379.0,
+   "change": 0.0,
    "lowest_seen": 379.0
   },
   {
@@ -1424,8 +1424,8 @@
    "price": 379.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20CDG%20on%202027-01-05%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 379.0,
+   "change": 0.0,
    "lowest_seen": 379.0
   },
   {
@@ -1440,8 +1440,8 @@
    "price": 379.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20CDG%20on%202027-01-06%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 379.0,
+   "change": 0.0,
    "lowest_seen": 379.0
   },
   {
@@ -1456,8 +1456,8 @@
    "price": 405.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-03%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 405.0,
+   "change": 0.0,
    "lowest_seen": 405.0
   },
   {
@@ -1472,8 +1472,8 @@
    "price": 425.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20ORY%20on%202027-01-03%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 425.0,
+   "change": 0.0,
    "lowest_seen": 425.0
   },
   {
@@ -1488,8 +1488,8 @@
    "price": 437.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20CDG%20on%202027-01-05%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 437.0,
+   "change": 0.0,
    "lowest_seen": 437.0
   },
   {
@@ -1504,8 +1504,8 @@
    "price": 441.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-04%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 441.0,
+   "change": 0.0,
    "lowest_seen": 441.0
   },
   {
@@ -1520,8 +1520,8 @@
    "price": 441.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-04%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 441.0,
+   "change": 0.0,
    "lowest_seen": 441.0
   },
   {
@@ -1536,8 +1536,8 @@
    "price": 441.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20CDG%20on%202027-01-04%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 441.0,
+   "change": 0.0,
    "lowest_seen": 441.0
   },
   {
@@ -1552,8 +1552,8 @@
    "price": 441.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-04%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 441.0,
+   "change": 0.0,
    "lowest_seen": 441.0
   },
   {
@@ -1568,8 +1568,8 @@
    "price": 441.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20CDG%20on%202027-01-04%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 441.0,
+   "change": 0.0,
    "lowest_seen": 441.0
   },
   {
@@ -1584,8 +1584,8 @@
    "price": 441.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-04%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 441.0,
+   "change": 0.0,
    "lowest_seen": 441.0
   },
   {
@@ -1600,8 +1600,8 @@
    "price": 441.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-04%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 441.0,
+   "change": 0.0,
    "lowest_seen": 441.0
   },
   {
@@ -1616,8 +1616,8 @@
    "price": 441.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-05%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 441.0,
+   "change": 0.0,
    "lowest_seen": 441.0
   },
   {
@@ -1632,8 +1632,8 @@
    "price": 441.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20CDG%20on%202027-01-05%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 441.0,
+   "change": 0.0,
    "lowest_seen": 441.0
   },
   {
@@ -1648,8 +1648,8 @@
    "price": 441.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-05%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 441.0,
+   "change": 0.0,
    "lowest_seen": 441.0
   },
   {
@@ -1664,8 +1664,8 @@
    "price": 441.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20CDG%20on%202027-01-05%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 441.0,
+   "change": 0.0,
    "lowest_seen": 441.0
   },
   {
@@ -1680,8 +1680,8 @@
    "price": 441.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-05%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 441.0,
+   "change": 0.0,
    "lowest_seen": 441.0
   },
   {
@@ -1696,8 +1696,8 @@
    "price": 441.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20CDG%20on%202027-01-07%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 441.0,
+   "change": 0.0,
    "lowest_seen": 441.0
   },
   {
@@ -1712,8 +1712,8 @@
    "price": 443.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20CDG%20on%202027-01-04%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 443.0,
+   "change": 0.0,
    "lowest_seen": 443.0
   },
   {
@@ -1728,8 +1728,8 @@
    "price": 457.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20CDG%20on%202027-01-05%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 457.0,
+   "change": 0.0,
    "lowest_seen": 457.0
   },
   {
@@ -1744,8 +1744,8 @@
    "price": 461.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20ORY%20on%202027-01-03%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 461.0,
+   "change": 0.0,
    "lowest_seen": 461.0
   },
   {
@@ -1760,8 +1760,8 @@
    "price": 483.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20CDG%20on%202027-01-03%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 483.0,
+   "change": 0.0,
    "lowest_seen": 483.0
   },
   {
@@ -1776,8 +1776,8 @@
    "price": 487.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20ORY%20on%202027-01-03%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 487.0,
+   "change": 0.0,
    "lowest_seen": 487.0
   },
   {
@@ -1792,8 +1792,8 @@
    "price": 487.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20CDG%20on%202027-01-03%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 487.0,
+   "change": 0.0,
    "lowest_seen": 487.0
   },
   {
@@ -1808,8 +1808,8 @@
    "price": 487.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20CDG%20on%202027-01-06%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 487.0,
+   "change": 0.0,
    "lowest_seen": 487.0
   },
   {
@@ -1824,8 +1824,8 @@
    "price": 489.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20CDG%20on%202027-01-04%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 489.0,
+   "change": 0.0,
    "lowest_seen": 489.0
   },
   {
@@ -1840,8 +1840,8 @@
    "price": 489.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20CDG%20on%202027-01-05%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 489.0,
+   "change": 0.0,
    "lowest_seen": 489.0
   },
   {
@@ -1856,8 +1856,8 @@
    "price": 489.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-05%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 489.0,
+   "change": 0.0,
    "lowest_seen": 489.0
   },
   {
@@ -1872,8 +1872,8 @@
    "price": 489.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-05%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 489.0,
+   "change": 0.0,
    "lowest_seen": 489.0
   },
   {
@@ -1888,8 +1888,8 @@
    "price": 489.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-05%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 489.0,
+   "change": 0.0,
    "lowest_seen": 489.0
   },
   {
@@ -1904,8 +1904,8 @@
    "price": 492.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20CDG%20on%202027-01-04%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 492.0,
+   "change": 0.0,
    "lowest_seen": 492.0
   },
   {
@@ -1920,8 +1920,8 @@
    "price": 502.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20CDG%20on%202027-01-04%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 502.0,
+   "change": 0.0,
    "lowest_seen": 502.0
   },
   {
@@ -1936,8 +1936,8 @@
    "price": 517.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20FEZ%20to%20ORY%20on%202027-01-03%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 517.0,
+   "change": 0.0,
    "lowest_seen": 517.0
   },
   {
@@ -1952,8 +1952,8 @@
    "price": 539.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-03%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 539.0,
+   "change": 0.0,
    "lowest_seen": 539.0
   },
   {
@@ -1968,8 +1968,8 @@
    "price": 547.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-03%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 547.0,
+   "change": 0.0,
    "lowest_seen": 547.0
   },
   {
@@ -1984,8 +1984,8 @@
    "price": 547.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-03%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 547.0,
+   "change": 0.0,
    "lowest_seen": 547.0
   },
   {
@@ -2000,8 +2000,8 @@
    "price": 547.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20CDG%20on%202027-01-03%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 547.0,
+   "change": 0.0,
    "lowest_seen": 547.0
   },
   {
@@ -2016,8 +2016,8 @@
    "price": 565.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20CDG%20on%202027-01-04%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 565.0,
+   "change": 0.0,
    "lowest_seen": 565.0
   },
   {
@@ -2032,8 +2032,8 @@
    "price": 592.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20CDG%20on%202027-01-03%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 592.0,
+   "change": 0.0,
    "lowest_seen": 592.0
   },
   {
@@ -2048,8 +2048,8 @@
    "price": 623.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20CDG%20on%202027-01-03%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 623.0,
+   "change": 0.0,
    "lowest_seen": 623.0
   },
   {
@@ -2064,8 +2064,8 @@
    "price": 636.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20CDG%20on%202027-01-03%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 636.0,
+   "change": 0.0,
    "lowest_seen": 636.0
   },
   {
@@ -2080,8 +2080,8 @@
    "price": 636.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20CDG%20on%202027-01-03%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 636.0,
+   "change": 0.0,
    "lowest_seen": 636.0
   },
   {
@@ -2096,8 +2096,8 @@
    "price": 646.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20CDG%20on%202027-01-03%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 646.0,
+   "change": 0.0,
    "lowest_seen": 646.0
   },
   {
@@ -2112,8 +2112,8 @@
    "price": 646.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-03%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 646.0,
+   "change": 0.0,
    "lowest_seen": 646.0
   },
   {
@@ -2128,8 +2128,8 @@
    "price": 646.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-03%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 646.0,
+   "change": 0.0,
    "lowest_seen": 646.0
   },
   {
@@ -2144,8 +2144,8 @@
    "price": 646.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20CDG%20on%202027-01-03%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 646.0,
+   "change": 0.0,
    "lowest_seen": 646.0
   },
   {
@@ -2160,8 +2160,8 @@
    "price": 646.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-03%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 646.0,
+   "change": 0.0,
    "lowest_seen": 646.0
   },
   {
@@ -2176,8 +2176,8 @@
    "price": 717.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20CDG%20on%202027-01-03%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 717.0,
+   "change": 0.0,
    "lowest_seen": 717.0
   },
   {
@@ -2192,8 +2192,8 @@
    "price": 717.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20CDG%20on%202027-01-03%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 717.0,
+   "change": 0.0,
    "lowest_seen": 717.0
   },
   {
@@ -2208,8 +2208,8 @@
    "price": 762.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-03%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 762.0,
+   "change": 0.0,
    "lowest_seen": 762.0
   },
   {
@@ -2224,8 +2224,8 @@
    "price": 797.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20CDG%20on%202027-01-03%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 797.0,
+   "change": 0.0,
    "lowest_seen": 797.0
   }
  ],
