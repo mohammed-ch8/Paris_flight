@@ -245,6 +245,14 @@ def main():
             best[o["id"]] = o
     offers = sorted(best.values(), key=lambda x: (x["price"], x["date"], x["depart"]))
 
+    # Budget cap: keep only flights at or under max_price. Flights we were tracking
+    # that moved above the cap are reported once ("over_cap") instead of vanishing silently.
+    max_price = cfg.get("max_price")
+    over_cap = []
+    if max_price is not None:
+        over_cap = [o for o in offers if o["price"] > max_price and o["id"] in prev_state]
+        offers = [o for o in offers if o["price"] <= max_price]
+
     thr = cfg["price_change_threshold_eur"]
     changes = []
     for o in offers:
@@ -259,7 +267,8 @@ def main():
         del h[:-MAX_HISTORY_POINTS]
 
     new_flights = [o for o in offers if o["previous_price"] is None] if not first_run else []
-    gone = [i for i in prev_state if i not in best and not any(i.endswith("-" + d) for d in failed_dates)]
+    kept_ids = {o["id"] for o in offers} | {o["id"] for o in over_cap}
+    gone = [i for i in prev_state if i not in kept_ids and not any(i.endswith("-" + d) for d in failed_dates)]
 
     # ---- cheapest ever per flight, for dashboard ----
     for o in offers:
@@ -268,7 +277,7 @@ def main():
     latest = {
         "generated_at": now_iso,
         "provider": provider,
-        "config": {k: cfg[k] for k in ("origins", "destinations", "date_from", "date_to", "direct_only", "currency")},
+        "config": {k: cfg.get(k) for k in ("origins", "destinations", "date_from", "date_to", "direct_only", "currency", "max_price")},
         "count": len(offers),
         "failed_dates": sorted(failed_dates),
         "offers": offers,
@@ -292,11 +301,29 @@ def main():
     last_daily = prev_meta.get("last_daily")
     today = date.today().isoformat()
     send_daily = (last_daily != today)
+    cap_txt = f" under {money(max_price, cur)}" if max_price is not None else ""
     if send_daily and offers:
         notify(
             f"Daily flights: from {money(offers[0]['price'], cur)}",
-            "Cheapest direct Morocco -> Paris, Jan 3-7:\n" + "\n".join(lines),
+            f"Cheapest direct Morocco -> Paris{cap_txt}, Jan 3-7:\n" + "\n".join(lines),
             topic, click=dashboard_url,
+        )
+    elif send_daily and max_price is not None:
+        notify(
+            "Daily flights: none in budget",
+            f"No direct flights{cap_txt} found today for Jan 3-7.",
+            topic, click=dashboard_url,
+        )
+
+    if over_cap and not first_run:
+        notify(
+            f"{len(over_cap)} flight(s) now above {money(max_price, cur)}",
+            "\n".join(
+                f"{o['date'][5:]} {o['origin']}->{o['destination']} {o['airline']}: "
+                f"{money(prev_state[o['id']], cur)} -> {money(o['price'], cur)}"
+                for o in over_cap[:10]
+            ),
+            topic, tags="warning", click=dashboard_url,
         )
 
     if changes and not first_run:
