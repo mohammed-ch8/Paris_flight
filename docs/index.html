@@ -181,7 +181,8 @@ async function load() {
     }
     const when = new Date(l.generated_at);
     const mock = l.provider === "mock" ? " · TEST DATA" : "";
-    $("sub").textContent = `Direct only · ${fmtDate(l.config.date_from)} – ${fmtDate(l.config.date_to)} · updated ${when.toLocaleString(undefined, { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" })}${mock}`;
+    const cap = l.config.max_price != null ? ` · max ${money(l.config.max_price, l.config.currency)}` : "";
+    $("sub").textContent = `Direct only${cap} · ${fmtDate(l.config.date_from)} – ${fmtDate(l.config.date_to)} · updated ${when.toLocaleString(undefined, { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" })}${mock}`;
     fillSelect($("f-origin"), l.config.origins, "All origins");
     fillSelect($("f-dest"), l.config.destinations, "All Paris airports");
     const dates = [...new Set(l.offers.map((x) => x.date))].sort();
