@@ -4,6 +4,7 @@
   "date_from": "2027-01-03",
   "date_to": "2027-01-07",
   "direct_only": true,
+  "max_price": 300,
   "adults": 1,
   "currency": "EUR",
   "provider": "serpapi",
