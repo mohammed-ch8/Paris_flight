@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T14:34:15+00:00",
+ "generated_at": "2026-12-26T13:59:09+00:00",
  "provider": "serpapi",
  "config": {
   "origins": [
@@ -18,7 +18,7 @@
   "currency": "EUR",
   "max_price": 300
  },
- "count": 48,
+ "count": 47,
  "failed_dates": [],
  "offers": [
   {
@@ -30,11 +30,11 @@
    "arrive": "10:00",
    "airline": "Ryanair",
    "flight_no": "FR5222",
-   "price": 81.0,
+   "price": 87.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20FEZ%20to%20BVA%20on%202027-01-07%20nonstop",
-   "previous_price": 82.0,
-   "change": -1.0,
+   "previous_price": 81.0,
+   "change": 6.0,
    "lowest_seen": 51.0
   },
   {
@@ -46,28 +46,28 @@
    "arrive": "13:55",
    "airline": "Transavia",
    "flight_no": "TO3051",
-   "price": 95.0,
+   "price": 111.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20FEZ%20to%20ORY%20on%202027-01-07%20nonstop",
    "previous_price": 95.0,
-   "change": 0.0,
+   "change": 16.0,
    "lowest_seen": 95.0
   },
   {
-   "id": "FR5222-FEZ-BVA-2027-01-05",
+   "id": "TO3059-FEZ-ORY-2027-01-06",
    "origin": "FEZ",
-   "destination": "BVA",
-   "date": "2027-01-05",
-   "depart": "06:55",
-   "arrive": "10:55",
-   "airline": "Ryanair",
-   "flight_no": "FR5222",
-   "price": 124.0,
+   "destination": "ORY",
+   "date": "2027-01-06",
+   "depart": "18:45",
+   "arrive": "22:45",
+   "airline": "Transavia",
+   "flight_no": "TO3059",
+   "price": 126.0,
    "currency": "EUR",
-   "link": "https://www.google.com/travel/flights?q=Flights%20from%20FEZ%20to%20BVA%20on%202027-01-05%20nonstop",
-   "previous_price": 127.0,
-   "change": -3.0,
-   "lowest_seen": 99.0
+   "link": "https://www.google.com/travel/flights?q=Flights%20from%20FEZ%20to%20ORY%20on%202027-01-06%20nonstop",
+   "previous_price": 142.0,
+   "change": -16.0,
+   "lowest_seen": 110.0
   },
   {
    "id": "TO3059-FEZ-ORY-2027-01-07",
@@ -81,8 +81,8 @@
    "price": 126.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20FEZ%20to%20ORY%20on%202027-01-07%20nonstop",
-   "previous_price": 110.0,
-   "change": 16.0,
+   "previous_price": 126.0,
+   "change": 0.0,
    "lowest_seen": 83.0
   },
   {
@@ -97,41 +97,25 @@
    "price": 127.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20BVA%20on%202027-01-07%20nonstop",
-   "previous_price": 155.0,
-   "change": -28.0,
+   "previous_price": 127.0,
+   "change": 0.0,
    "lowest_seen": 77.0
   },
   {
-   "id": "AT780-RBA-ORY-2027-01-07",
-   "origin": "RBA",
-   "destination": "ORY",
-   "date": "2027-01-07",
-   "depart": "07:00",
-   "arrive": "10:55",
-   "airline": "Royal Air Maroc",
-   "flight_no": "AT780",
-   "price": 133.0,
-   "currency": "EUR",
-   "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20ORY%20on%202027-01-07%20nonstop",
-   "previous_price": 188.0,
-   "change": -55.0,
-   "lowest_seen": 133.0
-  },
-  {
-   "id": "TO3059-FEZ-ORY-2027-01-06",
+   "id": "FR5222-FEZ-BVA-2027-01-05",
    "origin": "FEZ",
-   "destination": "ORY",
-   "date": "2027-01-06",
-   "depart": "18:45",
-   "arrive": "22:45",
-   "airline": "Transavia",
-   "flight_no": "TO3059",
-   "price": 142.0,
+   "destination": "BVA",
+   "date": "2027-01-05",
+   "depart": "06:55",
+   "arrive": "10:55",
+   "airline": "Ryanair",
+   "flight_no": "FR5222",
+   "price": 138.0,
    "currency": "EUR",
-   "link": "https://www.google.com/travel/flights?q=Flights%20from%20FEZ%20to%20ORY%20on%202027-01-06%20nonstop",
-   "previous_price": 142.0,
-   "change": 0.0,
-   "lowest_seen": 110.0
+   "link": "https://www.google.com/travel/flights?q=Flights%20from%20FEZ%20to%20BVA%20on%202027-01-05%20nonstop",
+   "previous_price": 124.0,
+   "change": 14.0,
+   "lowest_seen": 99.0
   },
   {
    "id": "TO3039-RBA-ORY-2027-01-07",
@@ -158,11 +142,11 @@
    "arrive": "19:10",
    "airline": "Ryanair",
    "flight_no": "FR5222",
-   "price": 159.0,
+   "price": 158.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20FEZ%20to%20BVA%20on%202027-01-06%20nonstop",
-   "previous_price": 129.0,
-   "change": 30.0,
+   "previous_price": 159.0,
+   "change": -1.0,
    "lowest_seen": 75.0
   },
   {
@@ -177,8 +161,8 @@
    "price": 163.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20FEZ%20to%20ORY%20on%202027-01-06%20nonstop",
-   "previous_price": 142.0,
-   "change": 21.0,
+   "previous_price": 163.0,
+   "change": 0.0,
    "lowest_seen": 111.0
   },
   {
@@ -190,28 +174,12 @@
    "arrive": "10:45",
    "airline": "Ryanair",
    "flight_no": "FR4357",
-   "price": 165.0,
+   "price": 164.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20BVA%20on%202027-01-06%20nonstop",
-   "previous_price": 148.0,
-   "change": 17.0,
+   "previous_price": 165.0,
+   "change": -1.0,
    "lowest_seen": 106.0
-  },
-  {
-   "id": "TO3039-RBA-ORY-2027-01-06",
-   "origin": "RBA",
-   "destination": "ORY",
-   "date": "2027-01-06",
-   "depart": "18:50",
-   "arrive": "22:50",
-   "airline": "Transavia",
-   "flight_no": "TO3039",
-   "price": 168.0,
-   "currency": "EUR",
-   "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20ORY%20on%202027-01-06%20nonstop",
-   "previous_price": 189.0,
-   "change": -21.0,
-   "lowest_seen": 166.0
   },
   {
    "id": "TO3033-RBA-ORY-2027-01-07",
@@ -225,8 +193,8 @@
    "price": 168.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20ORY%20on%202027-01-07%20nonstop",
-   "previous_price": 147.0,
-   "change": 21.0,
+   "previous_price": 168.0,
+   "change": 0.0,
    "lowest_seen": 147.0
   },
   {
@@ -241,9 +209,25 @@
    "price": 169.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20FEZ%20to%20ORY%20on%202027-01-06%20nonstop",
-   "previous_price": 192.0,
-   "change": -23.0,
+   "previous_price": 169.0,
+   "change": 0.0,
    "lowest_seen": 167.0
+  },
+  {
+   "id": "TO3069-CMN-ORY-2027-01-07",
+   "origin": "CMN",
+   "destination": "ORY",
+   "date": "2027-01-07",
+   "depart": "18:15",
+   "arrive": "22:25",
+   "airline": "Transavia",
+   "flight_no": "TO3069",
+   "price": 171.0,
+   "currency": "EUR",
+   "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-07%20nonstop",
+   "previous_price": 190.0,
+   "change": -19.0,
+   "lowest_seen": 169.0
   },
   {
    "id": "TO3051-FEZ-ORY-2027-01-05",
@@ -257,9 +241,41 @@
    "price": 186.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20FEZ%20to%20ORY%20on%202027-01-05%20nonstop",
-   "previous_price": 185.0,
-   "change": 1.0,
+   "previous_price": 186.0,
+   "change": 0.0,
    "lowest_seen": 162.0
+  },
+  {
+   "id": "TO3059-FEZ-ORY-2027-01-05",
+   "origin": "FEZ",
+   "destination": "ORY",
+   "date": "2027-01-05",
+   "depart": "18:35",
+   "arrive": "22:35",
+   "airline": "Transavia",
+   "flight_no": "TO3059",
+   "price": 186.0,
+   "currency": "EUR",
+   "link": "https://www.google.com/travel/flights?q=Flights%20from%20FEZ%20to%20ORY%20on%202027-01-05%20nonstop",
+   "previous_price": 209.0,
+   "change": -23.0,
+   "lowest_seen": 142.0
+  },
+  {
+   "id": "AT780-RBA-ORY-2027-01-07",
+   "origin": "RBA",
+   "destination": "ORY",
+   "date": "2027-01-07",
+   "depart": "07:00",
+   "arrive": "10:55",
+   "airline": "Royal Air Maroc",
+   "flight_no": "AT780",
+   "price": 187.0,
+   "currency": "EUR",
+   "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20ORY%20on%202027-01-07%20nonstop",
+   "previous_price": 133.0,
+   "change": 54.0,
+   "lowest_seen": 133.0
   },
   {
    "id": "AT736-RBA-CDG-2027-01-07",
@@ -273,8 +289,8 @@
    "price": 187.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20CDG%20on%202027-01-07%20nonstop",
-   "previous_price": 188.0,
-   "change": -1.0,
+   "previous_price": 187.0,
+   "change": 0.0,
    "lowest_seen": 151.0
   },
   {
@@ -289,9 +305,25 @@
    "price": 190.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20ORY%20on%202027-01-06%20nonstop",
-   "previous_price": 189.0,
-   "change": 1.0,
+   "previous_price": 190.0,
+   "change": 0.0,
    "lowest_seen": 130.0
+  },
+  {
+   "id": "TO3039-RBA-ORY-2027-01-06",
+   "origin": "RBA",
+   "destination": "ORY",
+   "date": "2027-01-06",
+   "depart": "18:50",
+   "arrive": "22:50",
+   "airline": "Transavia",
+   "flight_no": "TO3039",
+   "price": 190.0,
+   "currency": "EUR",
+   "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20ORY%20on%202027-01-06%20nonstop",
+   "previous_price": 168.0,
+   "change": 22.0,
+   "lowest_seen": 166.0
   },
   {
    "id": "TO3123-CMN-ORY-2027-01-07",
@@ -305,41 +337,25 @@
    "price": 190.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-07%20nonstop",
-   "previous_price": 189.0,
-   "change": 1.0,
+   "previous_price": 190.0,
+   "change": 0.0,
    "lowest_seen": 135.0
   },
   {
-   "id": "TO3069-CMN-ORY-2027-01-07",
-   "origin": "CMN",
-   "destination": "ORY",
-   "date": "2027-01-07",
-   "depart": "18:15",
-   "arrive": "22:25",
-   "airline": "Transavia",
-   "flight_no": "TO3069",
-   "price": 190.0,
-   "currency": "EUR",
-   "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-07%20nonstop",
-   "previous_price": 189.0,
-   "change": 1.0,
-   "lowest_seen": 169.0
-  },
-  {
-   "id": "TO3059-FEZ-ORY-2027-01-04",
+   "id": "FR5222-FEZ-BVA-2027-01-04",
    "origin": "FEZ",
-   "destination": "ORY",
+   "destination": "BVA",
    "date": "2027-01-04",
-   "depart": "17:55",
-   "arrive": "21:55",
-   "airline": "Transavia",
-   "flight_no": "TO3059",
-   "price": 201.0,
+   "depart": "17:40",
+   "arrive": "21:40",
+   "airline": "Ryanair",
+   "flight_no": "FR5222",
+   "price": 198.0,
    "currency": "EUR",
-   "link": "https://www.google.com/travel/flights?q=Flights%20from%20FEZ%20to%20ORY%20on%202027-01-04%20nonstop",
-   "previous_price": 221.0,
-   "change": -20.0,
-   "lowest_seen": 183.0
+   "link": "https://www.google.com/travel/flights?q=Flights%20from%20FEZ%20to%20BVA%20on%202027-01-04%20nonstop",
+   "previous_price": 208.0,
+   "change": -10.0,
+   "lowest_seen": 172.0
   },
   {
    "id": "AF1859-RBA-CDG-2027-01-07",
@@ -374,38 +390,6 @@
    "lowest_seen": 177.0
   },
   {
-   "id": "FR5222-FEZ-BVA-2027-01-04",
-   "origin": "FEZ",
-   "destination": "BVA",
-   "date": "2027-01-04",
-   "depart": "17:40",
-   "arrive": "21:40",
-   "airline": "Ryanair",
-   "flight_no": "FR5222",
-   "price": 208.0,
-   "currency": "EUR",
-   "link": "https://www.google.com/travel/flights?q=Flights%20from%20FEZ%20to%20BVA%20on%202027-01-04%20nonstop",
-   "previous_price": 241.0,
-   "change": -33.0,
-   "lowest_seen": 172.0
-  },
-  {
-   "id": "TO3059-FEZ-ORY-2027-01-05",
-   "origin": "FEZ",
-   "destination": "ORY",
-   "date": "2027-01-05",
-   "depart": "18:35",
-   "arrive": "22:35",
-   "airline": "Transavia",
-   "flight_no": "TO3059",
-   "price": 209.0,
-   "currency": "EUR",
-   "link": "https://www.google.com/travel/flights?q=Flights%20from%20FEZ%20to%20ORY%20on%202027-01-05%20nonstop",
-   "previous_price": 209.0,
-   "change": 0.0,
-   "lowest_seen": 142.0
-  },
-  {
    "id": "TO3123-CMN-ORY-2027-01-06",
    "origin": "CMN",
    "destination": "ORY",
@@ -417,9 +401,25 @@
    "price": 210.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-06%20nonstop",
-   "previous_price": 233.0,
-   "change": -23.0,
+   "previous_price": 210.0,
+   "change": 0.0,
    "lowest_seen": 152.0
+  },
+  {
+   "id": "TO3039-RBA-ORY-2027-01-05",
+   "origin": "RBA",
+   "destination": "ORY",
+   "date": "2027-01-05",
+   "depart": "16:30",
+   "arrive": "20:30",
+   "airline": "Transavia",
+   "flight_no": "TO3039",
+   "price": 214.0,
+   "currency": "EUR",
+   "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20ORY%20on%202027-01-05%20nonstop",
+   "previous_price": 243.0,
+   "change": -29.0,
+   "lowest_seen": 214.0
   },
   {
    "id": "AT736-RBA-CDG-2027-01-06",
@@ -436,6 +436,38 @@
    "previous_price": 215.0,
    "change": 0.0,
    "lowest_seen": 151.0
+  },
+  {
+   "id": "TO3051-FEZ-ORY-2027-01-04",
+   "origin": "FEZ",
+   "destination": "ORY",
+   "date": "2027-01-04",
+   "depart": "10:55",
+   "arrive": "14:55",
+   "airline": "Transavia",
+   "flight_no": "TO3051",
+   "price": 221.0,
+   "currency": "EUR",
+   "link": "https://www.google.com/travel/flights?q=Flights%20from%20FEZ%20to%20ORY%20on%202027-01-04%20nonstop",
+   "previous_price": 243.0,
+   "change": -22.0,
+   "lowest_seen": 201.0
+  },
+  {
+   "id": "TO3059-FEZ-ORY-2027-01-04",
+   "origin": "FEZ",
+   "destination": "ORY",
+   "date": "2027-01-04",
+   "depart": "17:55",
+   "arrive": "21:55",
+   "airline": "Transavia",
+   "flight_no": "TO3059",
+   "price": 221.0,
+   "currency": "EUR",
+   "link": "https://www.google.com/travel/flights?q=Flights%20from%20FEZ%20to%20ORY%20on%202027-01-04%20nonstop",
+   "previous_price": 201.0,
+   "change": 20.0,
+   "lowest_seen": 183.0
   },
   {
    "id": "TO3123-CMN-ORY-2027-01-05",
@@ -462,11 +494,11 @@
    "arrive": "09:05",
    "airline": "Air France",
    "flight_no": "AF1359",
-   "price": 236.0,
+   "price": 235.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20CDG%20on%202027-01-07%20nonstop",
    "previous_price": 236.0,
-   "change": 0.0,
+   "change": -1.0,
    "lowest_seen": 157.0
   },
   {
@@ -486,22 +518,6 @@
    "lowest_seen": 153.0
   },
   {
-   "id": "TO3051-FEZ-ORY-2027-01-04",
-   "origin": "FEZ",
-   "destination": "ORY",
-   "date": "2027-01-04",
-   "depart": "10:55",
-   "arrive": "14:55",
-   "airline": "Transavia",
-   "flight_no": "TO3051",
-   "price": 243.0,
-   "currency": "EUR",
-   "link": "https://www.google.com/travel/flights?q=Flights%20from%20FEZ%20to%20ORY%20on%202027-01-04%20nonstop",
-   "previous_price": 242.0,
-   "change": 1.0,
-   "lowest_seen": 201.0
-  },
-  {
    "id": "TO3035-RBA-ORY-2027-01-05",
    "origin": "RBA",
    "destination": "ORY",
@@ -513,25 +529,9 @@
    "price": 243.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20ORY%20on%202027-01-05%20nonstop",
-   "previous_price": 242.0,
-   "change": 1.0,
+   "previous_price": 243.0,
+   "change": 0.0,
    "lowest_seen": 189.0
-  },
-  {
-   "id": "TO3039-RBA-ORY-2027-01-05",
-   "origin": "RBA",
-   "destination": "ORY",
-   "date": "2027-01-05",
-   "depart": "16:30",
-   "arrive": "20:30",
-   "airline": "Transavia",
-   "flight_no": "TO3039",
-   "price": 243.0,
-   "currency": "EUR",
-   "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20ORY%20on%202027-01-05%20nonstop",
-   "previous_price": 242.0,
-   "change": 1.0,
-   "lowest_seen": 214.0
   },
   {
    "id": "TO3037-RBA-ORY-2027-01-05",
@@ -545,9 +545,25 @@
    "price": 243.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20ORY%20on%202027-01-05%20nonstop",
-   "previous_price": 242.0,
-   "change": 1.0,
+   "previous_price": 243.0,
+   "change": 0.0,
    "lowest_seen": 189.0
+  },
+  {
+   "id": "AF1259-RBA-CDG-2027-01-06",
+   "origin": "RBA",
+   "destination": "CDG",
+   "date": "2027-01-06",
+   "depart": "13:10",
+   "arrive": "17:10",
+   "airline": "Air France",
+   "flight_no": "AF1259",
+   "price": 245.0,
+   "currency": "EUR",
+   "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20CDG%20on%202027-01-06%20nonstop",
+   "previous_price": 249.0,
+   "change": -4.0,
+   "lowest_seen": 243.0
   },
   {
    "id": "AF1859-RBA-CDG-2027-01-06",
@@ -561,25 +577,25 @@
    "price": 249.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20CDG%20on%202027-01-06%20nonstop",
-   "previous_price": 250.0,
-   "change": -1.0,
+   "previous_price": 249.0,
+   "change": 0.0,
    "lowest_seen": 204.0
   },
   {
-   "id": "AF1259-RBA-CDG-2027-01-06",
+   "id": "AF1459-RBA-CDG-2027-01-06",
    "origin": "RBA",
    "destination": "CDG",
    "date": "2027-01-06",
-   "depart": "13:10",
-   "arrive": "17:10",
+   "depart": "15:55",
+   "arrive": "20:00",
    "airline": "Air France",
-   "flight_no": "AF1259",
+   "flight_no": "AF1459",
    "price": 249.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20CDG%20on%202027-01-06%20nonstop",
-   "previous_price": 250.0,
-   "change": -1.0,
-   "lowest_seen": 243.0
+   "previous_price": 274.0,
+   "change": -25.0,
+   "lowest_seen": 249.0
   },
   {
    "id": "FR4357-RBA-BVA-2027-01-04",
@@ -593,9 +609,25 @@
    "price": 257.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20BVA%20on%202027-01-04%20nonstop",
-   "previous_price": 256.0,
-   "change": 1.0,
+   "previous_price": 257.0,
+   "change": 0.0,
    "lowest_seen": 161.0
+  },
+  {
+   "id": "AT760-CMN-ORY-2027-01-07",
+   "origin": "CMN",
+   "destination": "ORY",
+   "date": "2027-01-07",
+   "depart": "07:00",
+   "arrive": "10:55",
+   "airline": "Royal Air Maroc",
+   "flight_no": "AT760",
+   "price": 264.0,
+   "currency": "EUR",
+   "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-07%20nonstop",
+   "previous_price": null,
+   "change": null,
+   "lowest_seen": 264.0
   },
   {
    "id": "AT778-CMN-CDG-2027-01-07",
@@ -662,54 +694,6 @@
    "lowest_seen": 215.0
   },
   {
-   "id": "AT704-CMN-CDG-2027-01-07",
-   "origin": "CMN",
-   "destination": "CDG",
-   "date": "2027-01-07",
-   "depart": "15:00",
-   "arrive": "19:05",
-   "airline": "Royal Air Maroc",
-   "flight_no": "AT704",
-   "price": 264.0,
-   "currency": "EUR",
-   "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20CDG%20on%202027-01-07%20nonstop",
-   "previous_price": 264.0,
-   "change": 0.0,
-   "lowest_seen": 187.0
-  },
-  {
-   "id": "AT750-CMN-ORY-2027-01-07",
-   "origin": "CMN",
-   "destination": "ORY",
-   "date": "2027-01-07",
-   "depart": "15:35",
-   "arrive": "19:30",
-   "airline": "Royal Air Maroc",
-   "flight_no": "AT750",
-   "price": 264.0,
-   "currency": "EUR",
-   "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20ORY%20on%202027-01-07%20nonstop",
-   "previous_price": 264.0,
-   "change": 0.0,
-   "lowest_seen": 215.0
-  },
-  {
-   "id": "AF1459-RBA-CDG-2027-01-06",
-   "origin": "RBA",
-   "destination": "CDG",
-   "date": "2027-01-06",
-   "depart": "15:55",
-   "arrive": "20:00",
-   "airline": "Air France",
-   "flight_no": "AF1459",
-   "price": 274.0,
-   "currency": "EUR",
-   "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20CDG%20on%202027-01-06%20nonstop",
-   "previous_price": 283.0,
-   "change": -9.0,
-   "lowest_seen": 272.0
-  },
-  {
    "id": "AT652-FEZ-ORY-2027-01-04",
    "origin": "FEZ",
    "destination": "ORY",
@@ -721,9 +705,25 @@
    "price": 275.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20FEZ%20to%20ORY%20on%202027-01-04%20nonstop",
-   "previous_price": 276.0,
-   "change": -1.0,
+   "previous_price": 275.0,
+   "change": 0.0,
    "lowest_seen": 245.0
+  },
+  {
+   "id": "AF1359-RBA-CDG-2027-01-06",
+   "origin": "RBA",
+   "destination": "CDG",
+   "date": "2027-01-06",
+   "depart": "05:00",
+   "arrive": "09:05",
+   "airline": "Air France",
+   "flight_no": "AF1359",
+   "price": 276.0,
+   "currency": "EUR",
+   "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20CDG%20on%202027-01-06%20nonstop",
+   "previous_price": 281.0,
+   "change": -5.0,
+   "lowest_seen": 275.0
   },
   {
    "id": "TO3069-CMN-ORY-2027-01-06",
@@ -742,22 +742,6 @@
    "lowest_seen": 211.0
   },
   {
-   "id": "AF1359-RBA-CDG-2027-01-06",
-   "origin": "RBA",
-   "destination": "CDG",
-   "date": "2027-01-06",
-   "depart": "05:00",
-   "arrive": "09:05",
-   "airline": "Air France",
-   "flight_no": "AF1359",
-   "price": 281.0,
-   "currency": "EUR",
-   "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20CDG%20on%202027-01-06%20nonstop",
-   "previous_price": 283.0,
-   "change": -2.0,
-   "lowest_seen": 275.0
-  },
-  {
    "id": "FR4357-RBA-BVA-2027-01-03",
    "origin": "RBA",
    "destination": "BVA",
@@ -766,11 +750,11 @@
    "arrive": "18:20",
    "airline": "Ryanair",
    "flight_no": "FR4357",
-   "price": 300.0,
+   "price": 294.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20RBA%20to%20BVA%20on%202027-01-03%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 300.0,
+   "change": -6.0,
    "lowest_seen": 267.0
   },
   {
@@ -782,188 +766,134 @@
    "arrive": "14:35",
    "airline": "Air France",
    "flight_no": "AF1897",
-   "price": 300.0,
+   "price": 296.0,
    "currency": "EUR",
    "link": "https://www.google.com/travel/flights?q=Flights%20from%20CMN%20to%20CDG%20on%202027-01-07%20nonstop",
-   "previous_price": null,
-   "change": null,
+   "previous_price": 300.0,
+   "change": -4.0,
    "lowest_seen": 283.0
   }
  ],
  "changes": [
   {
    "id": "FR5222-FEZ-BVA-2027-01-07",
-   "from": 82.0,
-   "to": 81.0,
-   "delta": -1.0
+   "from": 81.0,
+   "to": 87.0,
+   "delta": 6.0
   },
   {
-   "id": "FR5222-FEZ-BVA-2027-01-05",
-   "from": 127.0,
-   "to": 124.0,
-   "delta": -3.0
-  },
-  {
-   "id": "TO3059-FEZ-ORY-2027-01-07",
-   "from": 110.0,
-   "to": 126.0,
+   "id": "TO3051-FEZ-ORY-2027-01-07",
+   "from": 95.0,
+   "to": 111.0,
    "delta": 16.0
   },
   {
-   "id": "FR4357-RBA-BVA-2027-01-07",
-   "from": 155.0,
-   "to": 127.0,
-   "delta": -28.0
+   "id": "TO3059-FEZ-ORY-2027-01-06",
+   "from": 142.0,
+   "to": 126.0,
+   "delta": -16.0
   },
   {
-   "id": "AT780-RBA-ORY-2027-01-07",
-   "from": 188.0,
-   "to": 133.0,
-   "delta": -55.0
+   "id": "FR5222-FEZ-BVA-2027-01-05",
+   "from": 124.0,
+   "to": 138.0,
+   "delta": 14.0
   },
   {
    "id": "FR5222-FEZ-BVA-2027-01-06",
-   "from": 129.0,
-   "to": 159.0,
-   "delta": 30.0
-  },
-  {
-   "id": "TO3051-FEZ-ORY-2027-01-06",
-   "from": 142.0,
-   "to": 163.0,
-   "delta": 21.0
-  },
-  {
-   "id": "FR4357-RBA-BVA-2027-01-06",
-   "from": 148.0,
-   "to": 165.0,
-   "delta": 17.0
-  },
-  {
-   "id": "TO3039-RBA-ORY-2027-01-06",
-   "from": 189.0,
-   "to": 168.0,
-   "delta": -21.0
-  },
-  {
-   "id": "TO3033-RBA-ORY-2027-01-07",
-   "from": 147.0,
-   "to": 168.0,
-   "delta": 21.0
-  },
-  {
-   "id": "AT652-FEZ-ORY-2027-01-06",
-   "from": 192.0,
-   "to": 169.0,
-   "delta": -23.0
-  },
-  {
-   "id": "TO3051-FEZ-ORY-2027-01-05",
-   "from": 185.0,
-   "to": 186.0,
-   "delta": 1.0
-  },
-  {
-   "id": "AT736-RBA-CDG-2027-01-07",
-   "from": 188.0,
-   "to": 187.0,
+   "from": 159.0,
+   "to": 158.0,
    "delta": -1.0
   },
   {
-   "id": "TO3031-RBA-ORY-2027-01-06",
-   "from": 189.0,
-   "to": 190.0,
-   "delta": 1.0
-  },
-  {
-   "id": "TO3123-CMN-ORY-2027-01-07",
-   "from": 189.0,
-   "to": 190.0,
-   "delta": 1.0
+   "id": "FR4357-RBA-BVA-2027-01-06",
+   "from": 165.0,
+   "to": 164.0,
+   "delta": -1.0
   },
   {
    "id": "TO3069-CMN-ORY-2027-01-07",
-   "from": 189.0,
-   "to": 190.0,
-   "delta": 1.0
+   "from": 190.0,
+   "to": 171.0,
+   "delta": -19.0
   },
   {
-   "id": "TO3059-FEZ-ORY-2027-01-04",
-   "from": 221.0,
-   "to": 201.0,
-   "delta": -20.0
-  },
-  {
-   "id": "FR5222-FEZ-BVA-2027-01-04",
-   "from": 241.0,
-   "to": 208.0,
-   "delta": -33.0
-  },
-  {
-   "id": "TO3123-CMN-ORY-2027-01-06",
-   "from": 233.0,
-   "to": 210.0,
+   "id": "TO3059-FEZ-ORY-2027-01-05",
+   "from": 209.0,
+   "to": 186.0,
    "delta": -23.0
   },
   {
-   "id": "TO3051-FEZ-ORY-2027-01-04",
-   "from": 242.0,
-   "to": 243.0,
-   "delta": 1.0
+   "id": "AT780-RBA-ORY-2027-01-07",
+   "from": 133.0,
+   "to": 187.0,
+   "delta": 54.0
   },
   {
-   "id": "TO3035-RBA-ORY-2027-01-05",
-   "from": 242.0,
-   "to": 243.0,
-   "delta": 1.0
+   "id": "TO3039-RBA-ORY-2027-01-06",
+   "from": 168.0,
+   "to": 190.0,
+   "delta": 22.0
+  },
+  {
+   "id": "FR5222-FEZ-BVA-2027-01-04",
+   "from": 208.0,
+   "to": 198.0,
+   "delta": -10.0
   },
   {
    "id": "TO3039-RBA-ORY-2027-01-05",
-   "from": 242.0,
-   "to": 243.0,
-   "delta": 1.0
+   "from": 243.0,
+   "to": 214.0,
+   "delta": -29.0
   },
   {
-   "id": "TO3037-RBA-ORY-2027-01-05",
-   "from": 242.0,
-   "to": 243.0,
-   "delta": 1.0
+   "id": "TO3051-FEZ-ORY-2027-01-04",
+   "from": 243.0,
+   "to": 221.0,
+   "delta": -22.0
   },
   {
-   "id": "AF1859-RBA-CDG-2027-01-06",
-   "from": 250.0,
-   "to": 249.0,
+   "id": "TO3059-FEZ-ORY-2027-01-04",
+   "from": 201.0,
+   "to": 221.0,
+   "delta": 20.0
+  },
+  {
+   "id": "AF1359-RBA-CDG-2027-01-07",
+   "from": 236.0,
+   "to": 235.0,
    "delta": -1.0
   },
   {
    "id": "AF1259-RBA-CDG-2027-01-06",
-   "from": 250.0,
-   "to": 249.0,
-   "delta": -1.0
-  },
-  {
-   "id": "FR4357-RBA-BVA-2027-01-04",
-   "from": 256.0,
-   "to": 257.0,
-   "delta": 1.0
+   "from": 249.0,
+   "to": 245.0,
+   "delta": -4.0
   },
   {
    "id": "AF1459-RBA-CDG-2027-01-06",
-   "from": 283.0,
-   "to": 274.0,
-   "delta": -9.0
-  },
-  {
-   "id": "AT652-FEZ-ORY-2027-01-04",
-   "from": 276.0,
-   "to": 275.0,
-   "delta": -1.0
+   "from": 274.0,
+   "to": 249.0,
+   "delta": -25.0
   },
   {
    "id": "AF1359-RBA-CDG-2027-01-06",
-   "from": 283.0,
-   "to": 281.0,
-   "delta": -2.0
+   "from": 281.0,
+   "to": 276.0,
+   "delta": -5.0
+  },
+  {
+   "id": "FR4357-RBA-BVA-2027-01-03",
+   "from": 300.0,
+   "to": 294.0,
+   "delta": -6.0
+  },
+  {
+   "id": "AF1897-CMN-CDG-2027-01-07",
+   "from": 300.0,
+   "to": 296.0,
+   "delta": -4.0
   }
  ]
 }
